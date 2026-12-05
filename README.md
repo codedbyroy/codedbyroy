@@ -14,7 +14,7 @@ B.E. Information Science & Engineering ('27, Bengaluru) • Full-Stack & Backend
 
 I'm a 7th-semester **Information Science & Engineering** undergraduate in **Bengaluru** (graduating **2027**) focused on **Backend Engineering, Full-Stack Systems, and Applied AI**.
 
-- 🔭 Currently building & deploying full-stack and backend systems with **Python, TypeScript, FastAPI, Next.js, PostgreSQL, and Redis**
+- 🔭 Currently building & deploying full-stack and backend systems with **Python, TypeScript, FastAPI, Next.js, PostgreSQL, Redis, LangGraph, MCP, and AI Agents**
 - 🧪 Focused on automated testing, clean API design, and production-ready deployments
 - 🌱 Exploring **LLM / RAG workflows, AI Agents, and Cloud/Docker**
 - 📫 Reach me at **ankushroy.dev@gmail.com** | 🌐 [Portfolio](https://codedbyroy.github.io/ankushroy.portfolio/)
@@ -25,6 +25,7 @@ I'm a 7th-semester **Information Science & Engineering** undergraduate in **Beng
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Dual-Agent Architecture** (`TriageGuard` + `JobScout`) | LangGraph + MCP support triage agent (24h human approval) & APScheduler job-hunt pipeline with shared rate-limit/budget core | Python, FastAPI, LangGraph, MCP, SQLite, PostgreSQL, Docker | [Repo](https://github.com/codedbyroy/dual-agent-architecture) |
 | **SubTrack** | Unified subscription, mobile recharge & utility bill tracker | Next.js, Fastify, PostgreSQL, Redis, BullMQ | [Repo](https://github.com/codedbyroy/subtrack) · [Live](https://subtrack-ochre.vercel.app) |
 | **MarketPulse** | Async financial API uptime & latency monitor with incident dashboard | Python, FastAPI, PostgreSQL, Next.js | [Repo](https://github.com/codedbyroy/MarketPulse) |
 | **Brief (`shortify`)** | Serverless URL shortener with unique alias enforcement & tests | TypeScript, Cloudflare Workers, D1, Node.js | [Repo](https://github.com/codedbyroy/shortify) · [Live](https://brief-links-roy.leggeth069.workers.dev/) |
@@ -48,7 +49,7 @@ I'm a 7th-semester **Information Science & Engineering** undergraduate in **Beng
 
 ### Databases & Cloud / Tools
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,cloudflare,docker,git,github,linux,vercel,vitest" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,cloudflare,docker,git,github,linux,vercel,vitest,sqlite,pytest,githubactions" />
 </p>
 
 ---
