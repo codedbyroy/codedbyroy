@@ -29,9 +29,7 @@ I'm a 7th-semester **Information Science & Engineering** undergraduate in **Beng
 | **SubTrack** | Unified subscription, mobile recharge & utility bill tracker | Next.js, Fastify, PostgreSQL, Redis, BullMQ | [Repo](https://github.com/codedbyroy/subtrack) · [Live](https://subtrack-ochre.vercel.app) |
 | **MarketPulse** | Async financial API uptime & latency monitor with incident dashboard | Python, FastAPI, PostgreSQL, Next.js | [Repo](https://github.com/codedbyroy/MarketPulse) |
 | **Brief (`shortify`)** | Serverless URL shortener with unique alias enforcement & tests | TypeScript, Cloudflare Workers, D1, Node.js | [Repo](https://github.com/codedbyroy/shortify) · [Live](https://brief-links-roy.leggeth069.workers.dev/) |
-| **ChessLens** | Browser-based chess review with Stockfish WebAssembly & eval charts | Next.js, TypeScript, WebAssembly, Vitest | [Repo](https://github.com/codedbyroy/chess-game-review) |
-| **NEST** | ESP32 classroom occupancy-control prototype with host tests & sims | ESP32, C++, Python | [Repo](https://github.com/codedbyroy/NEST) · [Live](https://nest-dashboard-roy.leggeth069.workers.dev/) |
-| **DSA-HUB** | Data Structures & Algorithms interview prep solutions | Java | [Repo](https://github.com/codedbyroy/DSA-HUB) |
+| **Bharat Exam Radar** | Local dashboard for exploring Indian exam and recruitment notices from public portals | React, TypeScript, Vite, Express, Node.js | [Repo](https://github.com/codedbyroy/bharat-exam-radar) |
 
 ---
 
