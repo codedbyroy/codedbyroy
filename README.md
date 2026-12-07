@@ -4,34 +4,22 @@
 B.E. Information Science & Engineering ('27, Bengaluru) • Full-Stack & Backend Developer
 </h3>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=00F7B6&center=true&vCenter=true&width=720&lines=Full-Stack+%26+Backend+Developer;Python+%7C+FastAPI+%7C+TypeScript+%7C+Next.js;PostgreSQL+%7C+Redis+%7C+Cloudflare+Workers;Building+AI-Integrated+%26+Cloud+Apps;One+Commit+At+A+Time" />
-</p>
+## About Me
 
----
+I'm an Information Science & Engineering undergraduate in Bengaluru, graduating in 2027. I build full-stack applications and focus on backend architecture, API design, background jobs, and cloud deployment.
 
-# 👨‍💻 About Me
+[Portfolio](https://codedbyroy.github.io/ankushroy.portfolio/) · [Email](mailto:ankushroy.dev@gmail.com)
 
-I'm a 7th-semester **Information Science & Engineering** undergraduate in **Bengaluru** (graduating **2027**) focused on **Backend Engineering, Full-Stack Systems, and Applied AI**.
+## Featured Projects
 
-- 🔭 Currently building & deploying full-stack and backend systems with **Python, TypeScript, FastAPI, Next.js, PostgreSQL, Redis, LangGraph, MCP, and AI Agents**
-- 🧪 Focused on automated testing, clean API design, and production-ready deployments
-- 🌱 Exploring **LLM / RAG workflows, AI Agents, and Cloud/Docker**
-- 📫 Reach me at **ankushroy.dev@gmail.com** | 🌐 [Portfolio](https://codedbyroy.github.io/ankushroy.portfolio/)
-
----
-
-# 🚀 Featured Projects
-
-| Project | What It Does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Dual-Agent Architecture** (`TriageGuard` + `JobScout`) | LangGraph + MCP support triage agent (24h human approval) & APScheduler job-hunt pipeline with shared rate-limit/budget core | Python, FastAPI, LangGraph, MCP, SQLite, PostgreSQL, Docker | [Repo](https://github.com/codedbyroy/dual-agent-architecture) |
-| **SubTrack** | Unified subscription, mobile recharge & utility bill tracker | Next.js, Fastify, PostgreSQL, Redis, BullMQ | [Repo](https://github.com/codedbyroy/subtrack) · [Live](https://subtrack-ochre.vercel.app) |
-| **MarketPulse** | Async financial API uptime & latency monitor with incident dashboard | Python, FastAPI, PostgreSQL, Next.js | [Repo](https://github.com/codedbyroy/MarketPulse) |
-| **Brief (`shortify`)** | Serverless URL shortener with unique alias enforcement & tests | TypeScript, Cloudflare Workers, D1, Node.js | [Repo](https://github.com/codedbyroy/shortify) · [Live](https://brief-links-roy.leggeth069.workers.dev/) |
-| **Bharat Exam Radar** | Local dashboard for exploring Indian exam and recruitment notices from public portals | React, TypeScript, Vite, Express, Node.js | [Repo](https://github.com/codedbyroy/bharat-exam-radar) |
-
----
+| Project | What I built | Links |
+| --- | --- | --- |
+| **Bharat Exam Radar** | All-India government exam and job aggregator covering 13 portals on Cloudflare Workers and D1. Uses MiniSearch for search, cmdk for keyboard navigation, and RoadmapHub for per-job roadmaps. | [Live](https://bharat-exam-radar.leggeth069.workers.dev/) · [Repo](https://github.com/codedbyroy/bharat-exam-radar) |
+| **YojanaSetu** | Government scheme discovery and eligibility hub covering national schemes and five states. | [Repo](https://github.com/codedbyroy/yojana-setu) |
+| **Chronos Queue** | Background job queue. | |
+| **Indian Stock & IPO Scorer** | Scoring tool for Indian stocks and IPOs. | |
+| **Dual-Agent Architecture** | Support triage with a 24-hour human approval window and a scheduled job-search pipeline. Both workflows share rate limits and budget controls. | [Repo](https://github.com/codedbyroy/dual-agent-architecture) |
+| **SubTrack** | Subscription, mobile recharge, and utility bill tracker built with Next.js, Fastify, PostgreSQL, Redis, and BullMQ. | [Live](https://subtrack-ochre.vercel.app) · [Repo](https://github.com/codedbyroy/subtrack) |
 
 # 🛠 Tech Stack
 
@@ -83,10 +71,4 @@ I'm a 7th-semester **Information Science & Engineering** undergraduate in **Beng
 <a href="https://leetcode.com/codedbyroy">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-</p>
-
----
-
-<p align="center">
-### Building today what I'll be proud to deploy tomorrow.
 </p>
