@@ -1,0 +1,10 @@
+<svg width="1000" height="90" viewBox="0 0 1000 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,35 C240,5 460,65 720,25 C860,5 940,30 1000,20 L1000,90 L0,90 Z" fill="url(#fbg)" opacity="0.9"/>
+</svg>

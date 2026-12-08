@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=180&section=header&text=Ankush%20Kumar&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20Backend%20Developer%20%7C%20Cloudflare%20Workers%20%7C%20APIs&descAlignY=62&descSize=16" width="100%" />
+  <img src="./assets/header-banner.svg" width="100%" alt="Ankush Kumar Banner" />
 </p>
 
 <p align="center">
@@ -107,5 +107,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Wave" />
 </p>
