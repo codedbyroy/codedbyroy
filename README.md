@@ -14,12 +14,16 @@ I'm an Information Science & Engineering undergraduate in Bengaluru, graduating 
 
 | Project | What I built | Links |
 | --- | --- | --- |
-| **Bharat Exam Radar** | All-India government exam and job aggregator covering 13 portals on Cloudflare Workers and D1. Uses MiniSearch for search, cmdk for keyboard navigation, and RoadmapHub for per-job roadmaps. | [Live](https://bharat-exam-radar.leggeth069.workers.dev/) · [Repo](https://github.com/codedbyroy/bharat-exam-radar) |
-| **YojanaSetu** | Government scheme discovery and eligibility hub covering national schemes and five states. | [Repo](https://github.com/codedbyroy/yojana-setu) |
-| **Chronos Queue** | Background job queue. | |
-| **Indian Stock & IPO Scorer** | Scoring tool for Indian stocks and IPOs. | |
+| **Bharat Exam Radar** | All-India government exam and job aggregator on Cloudflare Workers and D1. Features MiniSearch, `cmdk` keyboard palette, RoadmapHub study plans, offline PWA support, and 830+ automated tests. | [Live](https://bharat-exam-radar.leggeth069.workers.dev/) · [Repo](https://github.com/codedbyroy/bharat-exam-radar) |
+| **YojanaSetu** | Bilingual (EN/HI) government scheme discovery & eligibility explorer covering 146+ schemes across all 36 Indian states & UTs, with static SEO guides, JSON-LD schema, and offline PWA support. | [Repo](https://github.com/codedbyroy/yojana-setu) |
 | **Dual-Agent Architecture** | Support triage with a 24-hour human approval window and a scheduled job-search pipeline. Both workflows share rate limits and budget controls. | [Repo](https://github.com/codedbyroy/dual-agent-architecture) |
 | **SubTrack** | Subscription, mobile recharge, and utility bill tracker built with Next.js, Fastify, PostgreSQL, Redis, and BullMQ. | [Live](https://subtrack-ochre.vercel.app) · [Repo](https://github.com/codedbyroy/subtrack) |
+
+## ⚡ Automation & Workflows
+
+- **CI/CD & Quality Gates:** Automated GitHub Actions pipelines running unit/integration tests, bundle-size budgets, and Cloudflare Workers / GitHub Pages deployments.
+- **Scheduled Pipelines:** Automated job-search & support triage workflows (`dual-agent-architecture`) with rate limits, budget controls, and human-in-the-loop approval.
+- **Profile & Repo Automation:** Automated GitHub contribution snake generation and scheduled data-sync cron workers.
 
 # 🛠 Tech Stack
 
@@ -40,7 +44,12 @@ I'm an Information Science & Engineering undergraduate in Bengaluru, graduating 
 
 ---
 
-# 🔥 Contribution Streak
+# 📊 GitHub Stats & Streak
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=codedbyroy&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codedbyroy&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=codedbyroy&theme=tokyonight&hide_border=true"/>
