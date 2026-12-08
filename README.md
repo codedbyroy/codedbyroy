@@ -1,14 +1,35 @@
-<h1 align="center">Hi 👋, I'm Ankush Kumar (Ankush Roy)</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=180&section=header&text=Ankush%20Kumar&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20Backend%20Developer%20%7C%20Cloudflare%20Workers%20%7C%20APIs&descAlignY=62&descSize=16" width="100%" />
+</p>
 
-<h3 align="center">
-B.E. Information Science & Engineering ('27, Bengaluru) • Full-Stack & Backend Developer
-</h3>
+<p align="center">
+  <a href="https://codedbyroy.github.io/ankushroy.portfolio/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=githubpages&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/ankush-kumar-9b197b372">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/codedbyroy">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="mailto:ankushroy.dev@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=codedbyroy&style=for-the-badge&color=1e3a8a" alt="Profile Views" />
+</p>
 
-## About Me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Fast+Edge+Apps+on+Cloudflare+Workers;Full-Stack+Engineering+%7C+APIs+%26+Background+Queues;830%2B+Tests+Passing+%7C+Shipping+Clean+Production+Code" alt="Typing SVG" />
+</p>
 
-I'm an Information Science & Engineering undergraduate in Bengaluru, graduating in 2027. I build full-stack applications and focus on backend architecture, API design, background jobs, and cloud deployment.
+---
 
-[Portfolio](https://codedbyroy.github.io/ankushroy.portfolio/) · [Email](mailto:ankushroy.dev@gmail.com)
+## 👨‍💻 About Me
+
+- 📍 Based in **Bengaluru, India** — B.E. Information Science & Engineering (`'27`)
+- 🚀 **Full-Stack & Backend Developer** focused on edge APIs, background job queues, and resilient cloud deployments
+- 🛠️ Built **Bharat Exam Radar** (830+ tests, Cloudflare Workers & D1) and **YojanaSetu** (146+ schemes across 36 Indian states & UTs)
+- 💡 Passionate about clean architecture, automated CI/CD quality gates, and fast, accessible web apps
 
 ## Featured Projects
 
@@ -52,7 +73,27 @@ I'm an Information Science & Engineering undergraduate in Bengaluru, graduating 
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=codedbyroy&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=codedbyroy&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codedbyroy&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=codedbyroy&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+# 💬 Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </p>
 
 ---
@@ -80,4 +121,8 @@ I'm an Information Science & Engineering undergraduate in Bengaluru, graduating 
 <a href="https://leetcode.com/codedbyroy">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
 </p>
