@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Fast+Edge+Apps+on+Cloudflare+Workers;Full-Stack+Engineering+%7C+APIs+%26+Background+Queues;830%2B+Tests+Passing+%7C+Shipping+Clean+Production+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Full-Stack+%26+Backend+Systems;API+Design+%7C+Distributed+Queues+%26+Cloud+Apps;830%2B+Tests+Passing+%7C+Shipping+Clean+Production+Code" alt="Typing SVG" />
 </p>
 
 ---
